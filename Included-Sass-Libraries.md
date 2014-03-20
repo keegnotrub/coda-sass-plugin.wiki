@@ -17,4 +17,4 @@ As of this writing the following libraries are included inside this plugin:
 
 ## Notes
 
-Zurb Foundation also includes Javascript files that you can [download](http://foundation.zurb.com/develop/download.html) directly from Zurb's website.
+Some Zurb Foundation components require Javascript files that are not a part of this plugin but you can [download](http://foundation.zurb.com/develop/download.html) them directly from Zurb's website.
