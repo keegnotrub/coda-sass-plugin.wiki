@@ -1,1 +1,1 @@
-Welcome to the coda-sass-plugin wiki!
+- [Using included Sass libraries](https://github.com/keegnotrub/coda-sass-plugin/wiki/Included-Sass-Libraries)
