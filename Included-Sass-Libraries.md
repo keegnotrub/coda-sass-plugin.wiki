@@ -1,8 +1,8 @@
 As of this writing the following libraries are included inside this plugin:
 
 - [Bourbon](http://bourbon.io) v3.1.8
-- [Bourbon Neat](http://neat.bourbon.io) v1.5.0
-- [Zurb Foundation](http://foundation.zurb.com) v5.2.1
+- [Bourbon Neat](http://neat.bourbon.io) v1.5.1
+- [Zurb Foundation](http://foundation.zurb.com) v5.2.2
 
 ## To Use
 
