@@ -1,7 +1,7 @@
 As of this writing the following libraries are included inside this plugin:
 
 - [Normalize.css](https://necolas.github.io/normalize.css/) v3.0.2
-- [Bourbon](http://bourbon.io) v4.2.2
+- [Bourbon](http://bourbon.io) v4.2.3
 - [Bourbon Neat](http://neat.bourbon.io) v1.7.2
 - [Zurb Foundation](http://foundation.zurb.com) v5.5.2
 
